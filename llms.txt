@@ -1,0 +1,20 @@
+# Jimmy Malhan
+
+> Jimmy Malhan builds Pretense, a local guard for AI coding tools, and writes the System Design Laws newsletter.
+
+Pretense swaps the secure data it notices, such as passwords, API keys and card numbers, for placeholders before code goes to the AI. What Pretense misses goes out as written.
+
+## Pages
+
+- [Jimmy Malhan](https://jimmymalhan.com/): Jimmy Malhan builds Pretense and writes System Design Laws, for teams that run AI in production.
+- [Pretense](https://jimmymalhan.com/pretense/): Pretense swaps the secure data it notices for placeholders on the laptop, before code goes to the AI.
+- [System Design Laws](https://jimmymalhan.com/system-design-laws/): A free newsletter on AI systems in production: how they work, what building Pretense taught, and how leaders run teams with AI.
+- [Articles](https://jimmymalhan.com/articles/): 9 articles on AI systems in production: learnings from Pretense, safe agents, and systems under load.
+- [About Jimmy](https://jimmymalhan.com/about/): The mission behind Pretense and System Design Laws, by founder Jimmy Malhan.
+- [Contact](https://jimmymalhan.com/contact/): Send an email to Jimmy Malhan at jimmy@pretense.ai.
+
+## Elsewhere
+
+- [Pretense](https://www.pretense.ai/): The product site.
+- [System Design Laws](https://systemdesignlaws.xyz/): Articles on AI systems in production.
+- [Newsletter](https://newsletter.systemdesignlaws.xyz/): Free signup, on Substack.
