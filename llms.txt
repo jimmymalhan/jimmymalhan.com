@@ -9,7 +9,7 @@ Pretense swaps the secure data it notices, such as passwords, API keys and card 
 - [Jimmy Malhan](https://jimmymalhan.com/): Jimmy Malhan builds Pretense and writes System Design Laws, for teams that run AI in production.
 - [Pretense](https://jimmymalhan.com/pretense/): Pretense swaps the secure data it notices for placeholders on the laptop, before code goes to the AI.
 - [System Design Laws](https://jimmymalhan.com/system-design-laws/): A free newsletter on AI systems in production: how they work, what building Pretense taught, and how leaders run teams with AI.
-- [Articles](https://jimmymalhan.com/articles/): 9 articles on AI systems in production: learnings from Pretense, safe agents, and systems under load.
+- [Articles](https://jimmymalhan.com/articles/): 9 picks from the System Design Laws library, sorted by the job they help with.
 - [About Jimmy](https://jimmymalhan.com/about/): The mission behind Pretense and System Design Laws, by founder Jimmy Malhan.
 - [Contact](https://jimmymalhan.com/contact/): Send an email to Jimmy Malhan at jimmy@pretense.ai.
 
